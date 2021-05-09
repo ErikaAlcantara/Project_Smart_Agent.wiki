@@ -33,7 +33,9 @@ an = {(0,0) = 1, (0, 1) = 2,  (0,2) = 3, (1, 0) = 8,
 
 ### Ações
 
-def mover(peça[x][y], vazio[x][y])
+def mover(tabuleiro, peça[x][y], vazio[x][y]):
+
+          peça[x][y], vazio[x][y] = vazio[x][y], peça[x][y]   
 
 Ao clicar em uma peça, a peça vazio troca de posição com aquela.
 
