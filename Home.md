@@ -73,5 +73,7 @@ O grafo abaixo representa espaços de estados possíveis, a partir de um estado 
 
 Partindo do estado objetivo, o grafo fica da seguinte forma:
 
+Obs: Foi escolhido um caminho aleatório apenas a título de ilustração.
+
 [IMG]
 
