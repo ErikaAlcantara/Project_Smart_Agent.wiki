@@ -53,12 +53,14 @@ def jogada_valida(tabuleiro, x , y):
 Não é permitido mover peças na diagonal, ou peças que não forem vizinhas.
 
 ### Espaço de Estados
+
 O grafo abaixo representa espaços de estados possíveis, a partir de um estado inicial. Demonstra-se até o terceiro nível apenas para ilustrar. Os estados já visitados não são representados.
 
 ![space states](https://github.com/ErikaAlcantara/Project_Smart_Agent/blob/main/src/Images/space_states.png)
 
 
-**Partindo-se do Objetivo**
+**Partindo do Objetivo**
+
 Partindo do estado objetivo, o grafo fica da seguinte forma:
 
 [IMG]
