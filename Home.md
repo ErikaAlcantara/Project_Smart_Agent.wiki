@@ -1,6 +1,6 @@
 # Welcome to the Project_Smart_Agent wiki!
 
-## 8 Puzzle
+## 8 Puzzle Game
 
 
 ### Ambiente
